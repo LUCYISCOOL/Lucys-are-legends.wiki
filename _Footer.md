@@ -1,0 +1,2 @@
+![](https://www.google.com.au/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiflfPEuLPXAhXCKZQKHf6fCpsQjhwIBQ&url=http%3A%2F%2Fwww.mirror.co.uk%2F3am%2Fcelebrity-news%2Fjustin-bieber-chows-down-asparagus-10045807&psig=AOvVaw2AsP1w_FNwgYmLr9HLksPf&ust=1510383870598037)
+This is our wiki about justin beiber eating asparagus please no foul workds hate you all byeeeeeeeeeee falisha
